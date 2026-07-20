@@ -1,0 +1,32 @@
+.filter-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.filter-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.filter-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-group button {
+    padding: 12px 22px;
+    border: 1px solid #2563eb;
+    background: white;
+    color: #2563eb;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-group button:hover {
+    background: #2563eb;
+    color: white;
+}

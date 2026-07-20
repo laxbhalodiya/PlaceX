@@ -1,0 +1,95 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 90vh;
+    padding: 80px 8%;
+}
+
+.hero-left {
+    flex: 1.1;
+}
+
+.hero-right {
+     flex:0.9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-right img {
+    width: 90%;
+    max-width: 430px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero span {
+    color: #2563eb;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.primary-btn {
+    background: #2563eb;
+    color: #fff;
+    border: none;
+}
+
+.primary-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: #fff;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.secondary-btn:hover {
+    background: #2563eb;
+    color: #fff;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.stat h3 {
+    font-size: 32px;
+    color: #2563eb;
+    margin-bottom: 5px;
+}
+
+.stat p {
+    font-size: 16px;
+    color: #666;
+    margin: 0;
+}
