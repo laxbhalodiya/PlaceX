@@ -1,10 +1,10 @@
-const Job = require("../models/Job");
+const Job = require("../models/job");
 
 const getAllJobs = async (req, res) => {
 
     try {
 
-        const jobs = await Job.find();
+        const jobs = await Job.find().populate("createdBy", "name email");
 
         res.status(200).json(jobs);
 
@@ -22,7 +22,14 @@ const createJob = async (req, res) => {
 
     try {
 
-        const job = await Job.create(req.body);
+        console.log(req.user);
+
+        const jobData = {
+            ...req.body,
+            createdBy: req.user.id
+        };
+
+        const job = await Job.create(jobData);
 
         res.status(201).json({
             message: "Job Created Successfully",

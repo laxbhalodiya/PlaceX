@@ -2,32 +2,59 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8%;
+
+    padding: 18px 8%;
+
     background: white;
+
     border-bottom: 1px solid #e5e7eb;
+
     position: sticky;
     top: 0;
+
     z-index: 1000;
 }
 
+
+/* ==============================
+   Logo
+============================== */
+
 .logo {
     text-decoration: none;
+
     color: #2563eb;
+
     font-size: 36px;
+
     font-weight: bold;
 }
 
+
+/* ==============================
+   Navigation
+============================== */
+
 nav ul {
     display: flex;
+
     list-style: none;
-    gap: 35px;
+
+    gap: 30px;
+
+    margin: 0;
+    padding: 0;
 }
 
 nav ul li a {
     text-decoration: none;
+
     color: #111827;
-    font-size: 17px;
+
+    font-size: 16px;
+
     font-weight: 500;
+
     transition: 0.3s;
 }
 
@@ -35,37 +62,221 @@ nav ul li a:hover {
     color: #2563eb;
 }
 
+
+/* ==============================
+   Right Side Buttons
+============================== */
+
 .nav-buttons {
     display: flex;
-    gap: 15px;
+
+    align-items: center;
+
+    gap: 12px;
 }
+
+
+/* ==============================
+   Login / Logout Button
+============================== */
 
 .login-btn,
 .register-btn {
-    padding: 10px 22px;
+    padding: 10px 20px;
+
     border-radius: 8px;
+
     cursor: pointer;
+
     font-size: 15px;
+
     transition: 0.3s;
 }
 
 .login-btn {
     background: white;
+
     color: #2563eb;
+
     border: 1px solid #2563eb;
 }
 
 .login-btn:hover {
     background: #2563eb;
+
     color: white;
 }
 
+
+/* ==============================
+   Register Button
+============================== */
+
 .register-btn {
     background: #2563eb;
+
     color: white;
+
     border: none;
 }
 
 .register-btn:hover {
     background: #1d4ed8;
+}
+
+
+/* ==============================
+   Profile Avatar
+============================== */
+
+.profile-avatar {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background: #2563eb;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.profile-avatar:hover {
+    background: #1d4ed8;
+
+    transform: scale(1.05);
+}
+
+
+/* ==============================
+   Tablet
+============================== */
+
+@media (max-width: 1100px) {
+
+    nav {
+        padding: 18px 4%;
+    }
+
+    nav ul {
+        gap: 18px;
+    }
+
+    nav ul li a {
+        font-size: 15px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+}
+
+
+/* ==============================
+   Mobile
+============================== */
+
+@media (max-width: 800px) {
+
+    nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+
+        padding: 15px 20px;
+    }
+
+    .logo {
+        width: 100%;
+
+        text-align: center;
+
+        font-size: 30px;
+    }
+
+    nav ul {
+        width: 100%;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .nav-buttons {
+        justify-content: center;
+    }
+
+}
+
+
+/* ==============================
+   Small Mobile
+============================== */
+
+@media (max-width: 500px) {
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .login-btn,
+    .register-btn {
+        padding: 8px 16px;
+
+        font-size: 14px;
+    }
+
+    .profile-avatar {
+        width: 38px;
+        height: 38px;
+
+        font-size: 16px;
+    }
+
+}
+
+.profile-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-btn:hover {
+    background-color: #1d4ed8;
 }

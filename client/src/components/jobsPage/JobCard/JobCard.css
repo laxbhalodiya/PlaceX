@@ -45,3 +45,20 @@
 .job-card button:hover{
     background:#1d4ed8;
 }
+
+@media (max-width: 1000px) {
+    .jobs-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .jobs-container {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+    }
+
+    .job-card {
+        padding: 25px;
+    }
+}

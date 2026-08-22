@@ -1,0 +1,80 @@
+.about-page {
+    min-height: calc(100vh - 140px);
+    background: #f5f7fb;
+    padding: 60px 20px;
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.about-header h1 {
+    color: #2864e6;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.about-header p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.about-card h2 {
+    color: #2864e6;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #555;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.about-goal {
+    margin-top: 25px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.about-goal h2 {
+    color: #2864e6;
+    margin-bottom: 15px;
+}
+
+.about-goal p {
+    color: #555;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-header h1 {
+        font-size: 34px;
+    }
+}

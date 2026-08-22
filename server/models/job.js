@@ -20,6 +20,18 @@ const jobSchema = new mongoose.Schema({
     salary: {
         type: Number,
         required: true
+    },
+
+    type: {
+        type: String,
+        enum: ["Full-Time", "Part-Time", "Internship"],
+        required: true
+    },
+
+    createdBy: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "User",
+        required: true
     }
 
 });

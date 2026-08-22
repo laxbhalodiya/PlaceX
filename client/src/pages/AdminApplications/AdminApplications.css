@@ -1,0 +1,477 @@
+.admin-applications-page {
+    min-height: calc(100vh - 140px);
+    background: #f5f7fb;
+    padding: 50px 20px;
+}
+
+.admin-applications-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   Header
+============================== */
+
+.admin-applications-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.admin-applications-header h1 {
+    color: #2864e6;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.admin-applications-header p {
+    color: #666;
+    font-size: 16px;
+}
+
+
+/* ==============================
+   Search + Filter
+============================== */
+
+.application-filters {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    margin-bottom: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.search-box {
+    flex: 1;
+}
+
+.search-box input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #2563eb;
+}
+
+
+.stream-filter {
+    width: 220px;
+}
+
+.stream-filter label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.stream-filter select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background: white;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+}
+
+.stream-filter select:focus {
+    border-color: #2563eb;
+}
+
+
+/* ==============================
+   Result Count
+============================== */
+
+.application-result-count {
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   Table
+============================== */
+
+.applications-table-wrapper {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+    overflow-x: auto;
+}
+
+.applications-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+.applications-table th {
+    background: #f1f5f9;
+    color: #374151;
+    padding: 16px 14px;
+    text-align: left;
+    font-size: 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.applications-table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #4b5563;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.applications-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.applications-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ==============================
+   Student Name
+============================== */
+
+.student-name-btn {
+    border: none;
+    background: none;
+    padding: 0;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.student-name-btn:hover {
+    text-decoration: underline;
+}
+
+.deleted-user {
+    color: #9ca3af;
+    font-style: italic;
+}
+
+
+/* ==============================
+   Status
+============================== */
+
+.admin-application-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.admin-status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.admin-status-accepted {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.admin-status-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+
+/* ==============================
+   Application Actions
+============================== */
+
+.application-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.application-actions button {
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.accept-btn {
+    background: #16a34a;
+}
+
+.accept-btn:hover {
+    background: #15803d;
+}
+
+.reject-btn {
+    background: #dc2626;
+}
+
+.reject-btn:hover {
+    background: #b91c1c;
+}
+
+.application-actions button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+/* ==============================
+   No Applications
+============================== */
+
+.no-admin-applications {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+    color: #666;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.no-admin-applications h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+
+/* ==============================
+   Loading
+============================== */
+
+.loading-applications {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+    color: #666;
+}
+
+
+/* ==============================
+   Student Profile Overlay
+============================== */
+
+.student-profile-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    z-index: 1000;
+}
+
+
+/* ==============================
+   Student Profile Modal
+============================== */
+
+.student-profile-modal {
+    width: 100%;
+    max-width: 500px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 30px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+    box-sizing: border-box;
+}
+
+
+/* ==============================
+   Modal Header
+============================== */
+
+.student-profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.student-profile-header h2 {
+    margin: 0;
+    color: #2563eb;
+}
+
+.close-profile-btn {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #f3f4f6;
+
+    color: #374151;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    line-height: 1;
+}
+
+.close-profile-btn:hover {
+    background: #e5e7eb;
+}
+
+
+/* ==============================
+   Profile Information
+============================== */
+
+.student-profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.student-profile-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 14px;
+
+    background: #f8fafc;
+
+    border-radius: 7px;
+}
+
+.student-profile-item strong {
+    color: #374151;
+}
+
+.student-profile-item span {
+    color: #111827;
+    text-align: right;
+    word-break: break-word;
+}
+
+
+/* ==============================
+   Admin Note
+============================== */
+
+.admin-profile-note {
+    margin-top: 20px;
+
+    padding: 12px;
+
+    background: #eff6ff;
+
+    border-radius: 7px;
+
+    color: #1e40af;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   Close Button
+============================== */
+
+.profile-close-button {
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 11px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+.profile-close-button:hover {
+    background: #1d4ed8;
+}
+
+
+/* ==============================
+   Mobile
+============================== */
+
+@media (max-width: 700px) {
+
+    .admin-applications-page {
+        padding: 35px 15px;
+    }
+
+    .admin-applications-header h1 {
+        font-size: 32px;
+    }
+
+    .application-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .stream-filter {
+        width: 100%;
+    }
+
+    .student-profile-modal {
+        padding: 22px;
+    }
+
+    .student-profile-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .student-profile-item span {
+        text-align: left;
+    }
+
+}

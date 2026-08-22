@@ -13,6 +13,16 @@ const userSchema = new mongoose.Schema({
         unique: true
     },
 
+    stream: {
+        type: String,
+        required: true
+    },
+
+    contactNumber: {
+        type: String,
+        required: true
+    },
+
     password: {
         type: String,
         required: true
@@ -22,6 +32,14 @@ const userSchema = new mongoose.Schema({
         type: String,
         enum: ["student", "admin"],
         default: "student"
+    },
+
+    resetPasswordToken: {
+        type: String
+    },
+
+    resetPasswordExpires: {
+        type: Date
     }
 
 });

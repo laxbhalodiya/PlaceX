@@ -1,0 +1,92 @@
+.admin-create-job-page {
+    min-height: calc(100vh - 140px);
+    background: #f5f7fb;
+    padding: 50px 20px;
+}
+
+.admin-create-job-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.admin-create-job-container h1 {
+    text-align: center;
+    color: #2864e6;
+    margin-bottom: 35px;
+}
+
+.create-job-field {
+    margin-bottom: 20px;
+}
+
+.create-job-field label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.create-job-field input,
+.create-job-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.create-job-field input:focus,
+.create-job-field select:focus {
+    outline: none;
+    border-color: #2864e6;
+}
+
+.create-job-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.create-job-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2864e6;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.create-job-btn:hover {
+    background: #1f54c7;
+}
+
+.cancel-create-job-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #6b7280;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.cancel-create-job-btn:hover {
+    background: #4b5563;
+}
+
+@media (max-width: 600px) {
+    .admin-create-job-container {
+        padding: 25px;
+    }
+
+    .create-job-actions {
+        flex-direction: column;
+    }
+}

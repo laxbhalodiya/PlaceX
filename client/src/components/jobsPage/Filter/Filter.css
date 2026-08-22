@@ -30,3 +30,30 @@
     background: #2563eb;
     color: white;
 }
+
+.filter-group button.active {
+    background: #2563eb;
+    color: white;
+}
+
+.filter-group button.active:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 650px) {
+    .filter-section {
+        padding: 35px 20px;
+    }
+
+    .filter-section h2 {
+        font-size: 26px;
+    }
+
+    .filter-group {
+        gap: 10px;
+    }
+
+    .filter-group button {
+        padding: 10px 16px;
+    }
+}

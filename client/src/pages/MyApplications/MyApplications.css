@@ -1,0 +1,91 @@
+.my-applications-page {
+    min-height: calc(100vh - 140px);
+    background: #f5f7fb;
+    padding: 50px 20px;
+}
+
+.my-applications-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.my-applications-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.my-applications-header h1 {
+    color: #2864e6;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.my-applications-header p {
+    color: #666;
+    font-size: 16px;
+}
+
+.applications-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.application-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+.application-card h2 {
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.application-card p {
+    color: #555;
+    margin: 8px 0;
+}
+
+.application-status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-accepted {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.no-applications {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+    color: #666;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+@media (max-width: 700px) {
+    .applications-list {
+        grid-template-columns: 1fr;
+    }
+
+    .my-applications-header h1 {
+        font-size: 32px;
+    }
+}

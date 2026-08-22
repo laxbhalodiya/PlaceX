@@ -53,3 +53,31 @@
 .search-box button:hover {
     background: #1d4ed8;
 }
+
+@media (max-width: 700px) {
+    .search-section {
+        padding: 60px 20px;
+    }
+
+    .search-content h1 {
+        font-size: 36px;
+    }
+
+    .search-content p {
+        font-size: 16px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input {
+        max-width: none;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
