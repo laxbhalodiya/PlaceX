@@ -41,9 +41,21 @@
     box-sizing: border-box;
 }
 
-.register-form input:focus {
+.register-form input:focus,
+.register-form select:focus {
     outline: none;
     border-color: #2864e6;
+}
+
+.register-form select {
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    background: white;
+    cursor: pointer;
 }
 
 .register-form button {

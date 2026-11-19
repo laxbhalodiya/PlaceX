@@ -141,16 +141,22 @@ This message was sent through the PlaceX Contact Us form.
         // Send Email
         // ==============================
 
+        // Build HTML for email
+        const emailHtml = `
+            <h2>New Contact Message - PlaceX</h2>
+            <p><strong>Name:</strong> ${cleanName}</p>
+            <p><strong>Email:</strong> ${cleanEmail}</p>
+            <p><strong>Subject:</strong> ${cleanSubject}</p>
+            <p><strong>Message:</strong></p>
+            <p>${cleanMessage}</p>
+            <hr/>
+            <p>This message was sent through the PlaceX Contact Us form.</p>
+        `;
+
         await sendEmail(
-
             process.env.EMAIL_USER,
-
             `PlaceX Contact: ${cleanSubject}`,
-
-            emailText,
-
-            cleanEmail
-
+            emailHtml
         );
 
 

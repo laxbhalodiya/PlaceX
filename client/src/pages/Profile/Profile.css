@@ -100,8 +100,22 @@
     outline: none;
 }
 
-.profile-form input:focus {
+.profile-form input:focus,
+.profile-form select:focus {
     border-color: #2563eb;
+}
+
+.profile-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+    cursor: pointer;
 }
 
 

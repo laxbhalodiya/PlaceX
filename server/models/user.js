@@ -15,12 +15,14 @@ const userSchema = new mongoose.Schema({
 
     stream: {
         type: String,
+        enum: ["BCA", "B.Sc.IT", "B.Tech", "BBA"],
         required: true
     },
 
     contactNumber: {
         type: String,
-        required: true
+        required: true,
+        match: /^[0-9]{10}$/
     },
 
     password: {

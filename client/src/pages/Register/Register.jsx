@@ -102,15 +102,19 @@ const Register = () => {
 
                     <label>Stream</label>
 
-                    <input
-                        type="text"
-                        placeholder="Enter your stream"
+                    <select
                         value={stream}
                         onChange={(e) =>
                             setStream(e.target.value)
                         }
                         required
-                    />
+                    >
+                        <option value="">Select your stream</option>
+                        <option value="BCA">BCA</option>
+                        <option value="B.Sc.IT">B.Sc.IT</option>
+                        <option value="B.Tech">B.Tech</option>
+                        <option value="BBA">BBA</option>
+                    </select>
 
 
                     <label>Contact Number</label>
